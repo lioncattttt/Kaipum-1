@@ -1,0 +1,11 @@
+path: D:\Kaipum\roboflow_export
+train: train/images
+val: val/images
+test: test/images
+
+nc: 4
+names:
+  0: 'Acclimation & Initial Budding'
+  1: 'Exponential Multiplication'
+  2: 'Surface Coverage & Early Harvest'
+  3: 'Full Maturity & Peak Harvest'
